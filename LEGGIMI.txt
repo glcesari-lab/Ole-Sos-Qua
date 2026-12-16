@@ -1,0 +1,24 @@
+SCHEDA FRANTOIO OLE.SOS.QUA. - APP INSTALLABILE (PWA)
+
+CONTENUTO
+ index.html, manifest.webmanifest, sw.js, cartella icons
+
+PUBBLICAZIONE GRATUITA SU GITHUB PAGES
+ 1. Crea un account su github.com e un nuovo repository pubblico (es. scheda-frantoio).
+ 2. Add file > Upload files: carica TUTTI i file e la cartella icons (decomprimi lo zip prima).
+ 3. Settings > Pages > Source: "Deploy from a branch", branch main, cartella /(root), Save.
+ 4. Dopo 1-2 minuti l'indirizzo e': https://TUONOME.github.io/scheda-frantoio/
+
+INSTALLAZIONE SU ANDROID
+ Apri l'indirizzo con Chrome > menu (tre puntini) > "Installa app" (o "Aggiungi a schermata Home").
+INSTALLAZIONE SU iPHONE/iPAD
+ Apri con Safari > Condividi > "Aggiungi alla schermata Home".
+INSTALLAZIONE SU PC
+ Chrome/Edge: icona "Installa" nella barra dell'indirizzo.
+
+Dopo la prima apertura con internet, l'app funziona anche offline.
+
+NOTE
+ - I dati restano nel dispositivo: esporta l'Excel spesso.
+ - Per aggiornare l'app, sostituisci i file e cambia V='osq-v1' in sw.js (es. osq-v2).
+ - Non funziona aprendo index.html con doppio clic: serve l'indirizzo https.
